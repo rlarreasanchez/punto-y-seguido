@@ -7,21 +7,22 @@
     align-items: center;
     font-family: font("display");
     font-size: rem(20);
+    font-weight: 700;
     color: inherit;
+    letter-spacing: -0.02em;
     text-decoration: none;
 
     &__dot {
       width: 0.875em;
       height: 0.875em;
-      background-color: currentcolor;
+      background-color: color("coral");
       border-radius: 50%;
 
-      @include smooth(transform, background-color);
+      @include smooth(transform);
     }
 
     @media (hover: hover) {
       &:hover &__dot {
-        background-color: color("coral");
         transform: scale(1.35);
       }
     }

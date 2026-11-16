@@ -59,9 +59,9 @@
   }
 
   &__orb--small {
-    inset-block-end: 26%;
-    inset-inline-start: 3%;
-    width: 7vw;
+    inset-block-start: 6%;
+    inset-inline-start: 31%;
+    width: 6vw;
     aspect-ratio: 1;
     background-color: color("brand-deep");
   }
@@ -87,7 +87,7 @@
     height: 100%;
     object-fit: cover;
     mix-blend-mode: multiply;
-    filter: grayscale(1) brightness(1.15) contrast(1.15);
+    filter: grayscale(1) brightness(1.35) contrast(1.1);
   }
 
   &__title {
@@ -260,6 +260,12 @@
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: spacing(1.5);
+      align-items: stretch;
+    }
+
+    // En móvil se cruzaría con el texto
+    &__orb--small {
+      display: none;
     }
 
     &__dot {
@@ -288,10 +294,17 @@
 
     @container poster (min-width: 48rem) {
       &__cover {
-        grid-template-rows: minmax(0, 1fr) auto auto auto;
         grid-template-columns: repeat(12, minmax(0, 1fr));
         gap: spacing(2);
-        min-height: calc(100dvh - 8.5rem);
+
+        @media (aspect-ratio >= 5 / 4) {
+          grid-template-rows: minmax(0, 1fr) auto minmax(0, 1fr) auto auto auto;
+          min-height: calc(100dvh - 8.5rem);
+        }
+      }
+
+      &__orb--small {
+        display: block;
       }
 
       &__dot {
@@ -337,6 +350,30 @@
 
       &__links-item {
         flex: 1;
+      }
+
+      // Con el póster a pantalla completa sobra altura
+      @media (aspect-ratio >= 5 / 4) {
+        &__dot {
+          grid-row: 1 / 4;
+        }
+
+        &__date,
+        &__venue {
+          grid-row: 2;
+        }
+
+        &__title {
+          grid-row: 4;
+        }
+
+        &__phrase {
+          grid-row: 5;
+        }
+
+        &__links {
+          grid-row: 6;
+        }
       }
     }
   }
