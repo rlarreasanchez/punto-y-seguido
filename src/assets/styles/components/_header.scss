@@ -4,13 +4,19 @@
 
 @layer components {
   .header {
-    position: sticky;
-    top: 0;
+    position: var(--page-header-position, sticky);
+    inset-block-start: 0;
+    inset-inline: 0;
     z-index: 20;
     color: var(--page-header-color, #{color("brand")});
     background: var(--page-header-bg, #{paper-glass()});
     border-block-end: 1px solid var(--page-header-rule, #{color("rule")});
-    backdrop-filter: blur(14px);
+    backdrop-filter: var(--page-header-blur, blur(14px));
+
+    // Con el menú móvil abierto necesita fondo para leerse sobre el contenido
+    &:has(.show, .collapsing) {
+      background: var(--page-header-open-bg, var(--page-header-bg, #{paper-glass()}));
+    }
 
     &__inner {
       @include page-width;

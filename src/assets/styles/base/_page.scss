@@ -2,9 +2,12 @@
 @use "../abstracts" as *;
 
 .page {
-  // En la portada la cabecera se funde con el póster
+  // En la portada la cabecera flota transparente sobre el póster
   &--cover {
-    --page-header-bg: #{color("brand")};
+    --page-header-position: absolute;
+    --page-header-bg: transparent;
+    --page-header-open-bg: #{color("brand")};
+    --page-header-blur: none;
     --page-header-width: none;
     --page-focus: #{color("lime")};
     --page-header-color: #{color("surface")};

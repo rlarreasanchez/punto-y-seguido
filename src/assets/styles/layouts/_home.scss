@@ -36,7 +36,8 @@
     flex-direction: column;
     gap: spacing(2);
     align-items: center;
-    padding: spacing(2) variables.$page-gutter spacing(3);
+    padding: calc(var(--poster-header, 4.5rem) + #{spacing(2)})
+      variables.$page-gutter spacing(3);
     text-align: center;
   }
 
@@ -299,7 +300,7 @@
 
         @media (aspect-ratio >= 5 / 4) {
           grid-template-rows: minmax(0, 1fr) auto minmax(0, 1fr) auto auto auto;
-          min-height: calc(100dvh - 8.5rem);
+          min-height: calc(100dvh - 8.5rem + var(--poster-header, 4.5rem));
         }
       }
 
