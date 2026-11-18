@@ -15,7 +15,10 @@
 
     // Con el menú móvil abierto necesita fondo para leerse sobre el contenido
     &:has(.show, .collapsing) {
-      background: var(--page-header-open-bg, var(--page-header-bg, #{paper-glass()}));
+      background: var(
+        --page-header-open-bg,
+        var(--page-header-bg, #{paper-glass()})
+      );
     }
 
     &__inner {
@@ -62,12 +65,25 @@
 
         position: absolute;
         inset-block-end: spacing(0.5);
-        inset-inline: spacing(1.75);
+        inset-inline: 0;
         height: 2px;
         content: "";
         background-color: color("coral");
         border-radius: 2px;
         transform: scaleX(0);
+        transform-origin: left;
+
+        @include mq("md") {
+          inset-inline: spacing(1.75);
+          transform-origin: center;
+        }
+      }
+
+      // En el menú móvil el subrayado solo cubre el texto
+      width: fit-content;
+
+      @include mq("md") {
+        width: auto;
       }
 
       @media (hover: hover) {
