@@ -33,141 +33,291 @@
   </head>
   <body class="page page--cover">
     <include src="./views/header.html"></include>
-    <main id="contenido" class="poster">
-      <span class="poster__orb poster__orb--large" aria-hidden="true"></span>
-      <span class="poster__orb poster__orb--small" aria-hidden="true"></span>
-      <div class="poster__cover">
-        <picture class="poster__dot">
-          <source
-            srcset="
-              ./assets/images/pluma.jpg?as=webp&width=500 500w,
-              ./assets/images/pluma.jpg?as=webp&width=900 900w
-            "
-            sizes="(min-width: 768px) 32vw, 70vw"
-            type="image/webp"
-          />
-          <img
-            class="poster__photo"
-            src="./assets/images/pluma.jpg?width=900"
-            alt="Una pluma estilográfica escribiendo a mano sobre papel"
-            width="900"
-            height="600"
-            fetchpriority="high"
-          />
-        </picture>
-        <h1 class="poster__title">Punto y seguido</h1>
-        <p class="poster__date">
-          <span class="poster__days">
-            <time datetime="2027-04-22">22</time>–<time datetime="2027-04-25"
-              >25</time
-            >
-          </span>
-          <span class="poster__month">de abril de 2027</span>
-        </p>
-        <div class="poster__venue">
-          <p class="poster__place">
-            <strong class="poster__city">Soria</strong>
-            Centro Cultural La&nbsp;Imprenta
-          </p>
-          <a class="poster__voices" href="./ponentes.html">
-            <span class="poster__faces">
-              <img
-                class="poster__face"
-                src="./assets/images/amara-diallo.jpg?as=webp&width=96&height=96&fit=cover"
-                alt=""
-                width="48"
-                height="48"
-              />
-              <img
-                class="poster__face"
-                src="./assets/images/hugo-mercader.jpg?as=webp&width=96&height=96&fit=cover"
-                alt=""
-                width="48"
-                height="48"
-              />
-              <img
-                class="poster__face"
-                src="./assets/images/carmen-villalba.jpg?as=webp&width=96&height=96&fit=cover"
-                alt=""
-                width="48"
-                height="48"
-              />
-              <img
-                class="poster__face"
-                src="./assets/images/ruben-salcedo.jpg?as=webp&width=96&height=96&fit=cover"
-                alt=""
-                width="48"
-                height="48"
-              />
+    <main id="contenido">
+      <div class="poster">
+        <span class="poster__orb poster__orb--large" aria-hidden="true"></span>
+        <span class="poster__orb poster__orb--small" aria-hidden="true"></span>
+        <div class="poster__cover">
+          <picture class="poster__dot">
+            <source
+              srcset="
+                ./assets/images/pluma.jpg?as=webp&width=500 500w,
+                ./assets/images/pluma.jpg?as=webp&width=900 900w
+              "
+              sizes="(min-width: 768px) 32vw, 70vw"
+              type="image/webp"
+            />
+            <img
+              class="poster__photo"
+              src="./assets/images/pluma.jpg?width=900"
+              alt="Una pluma estilográfica escribiendo a mano sobre papel"
+              width="900"
+              height="600"
+              fetchpriority="high"
+            />
+          </picture>
+          <h1 class="poster__title">Punto y seguido</h1>
+          <p class="poster__date">
+            <span class="poster__days">
+              <time datetime="2027-04-22">22</time>–<time datetime="2027-04-25"
+                >25</time
+              >
             </span>
-            Seis voces
-          </a>
+            <span class="poster__month">de abril de 2027</span>
+          </p>
+          <div class="poster__venue">
+            <p class="poster__place">
+              <strong class="poster__city">Soria</strong>
+              Centro Cultural La&nbsp;Imprenta
+            </p>
+            <a class="poster__voices" href="./ponentes.html">
+              <span class="poster__faces">
+                <img
+                  class="poster__face"
+                  src="./assets/images/amara-diallo.jpg?as=webp&width=96&height=96&fit=cover"
+                  alt=""
+                  width="48"
+                  height="48"
+                />
+                <img
+                  class="poster__face"
+                  src="./assets/images/hugo-mercader.jpg?as=webp&width=96&height=96&fit=cover"
+                  alt=""
+                  width="48"
+                  height="48"
+                />
+                <img
+                  class="poster__face"
+                  src="./assets/images/carmen-villalba.jpg?as=webp&width=96&height=96&fit=cover"
+                  alt=""
+                  width="48"
+                  height="48"
+                />
+                <img
+                  class="poster__face"
+                  src="./assets/images/ruben-salcedo.jpg?as=webp&width=96&height=96&fit=cover"
+                  alt=""
+                  width="48"
+                  height="48"
+                />
+              </span>
+              Seis voces
+            </a>
+          </div>
+          <p class="poster__phrase">
+            Un punto no acaba nada. Cuatro días de charlas, talleres y cursos de
+            escritura, y un concurso de relato para seguir escribiendo.
+          </p>
+          <ul class="poster__links">
+            <li class="poster__links-item">
+              <a class="poster__link" href="./ponentes.html">
+                <span class="poster__link-label">Ponentes</span>
+                <span class="poster__link-note">Quién viene a contarlo</span>
+                <i
+                  class="poster__arrow fa-solid fa-arrow-right"
+                  aria-hidden="true"
+                ></i>
+              </a>
+            </li>
+            <li class="poster__links-item">
+              <a class="poster__link" href="./articulo.html">
+                <span class="poster__link-label">Artículo</span>
+                <span class="poster__link-note">Por qué este nombre</span>
+                <i
+                  class="poster__arrow fa-solid fa-arrow-right"
+                  aria-hidden="true"
+                ></i>
+              </a>
+            </li>
+            <li class="poster__links-item">
+              <a class="poster__link" href="./participa.html">
+                <span class="poster__link-label">Participa</span>
+                <span class="poster__link-note">Programa e inscripción</span>
+                <i
+                  class="poster__arrow fa-solid fa-arrow-right"
+                  aria-hidden="true"
+                ></i>
+              </a>
+            </li>
+          </ul>
         </div>
-        <p class="poster__phrase">
-          Un punto no acaba nada. Cuatro días de charlas, talleres y cursos de
-          escritura, y un concurso de relato para seguir escribiendo.
-        </p>
-        <ul class="poster__links">
-          <li class="poster__links-item">
-            <a class="poster__link" href="./ponentes.html">
-              <span class="poster__link-label">Ponentes</span>
-              <span class="poster__link-note">Quién viene a contarlo</span>
-              <i
-                class="poster__arrow fa-solid fa-arrow-right"
-                aria-hidden="true"
-              ></i>
-            </a>
-          </li>
-          <li class="poster__links-item">
-            <a class="poster__link" href="./articulo.html">
-              <span class="poster__link-label">Artículo</span>
-              <span class="poster__link-note">Por qué este nombre</span>
-              <i
-                class="poster__arrow fa-solid fa-arrow-right"
-                aria-hidden="true"
-              ></i>
-            </a>
-          </li>
-          <li class="poster__links-item">
-            <a class="poster__link" href="./participa.html">
-              <span class="poster__link-label">Participa</span>
-              <span class="poster__link-note">Programa e inscripción</span>
-              <i
-                class="poster__arrow fa-solid fa-arrow-right"
-                aria-hidden="true"
-              ></i>
-            </a>
-          </li>
-        </ul>
+        <div class="marquee">
+          <div class="marquee__track" aria-hidden="true">
+            <div class="marquee__group">
+              <span class="marquee__word">Charlas</span
+              ><span class="marquee__word">Talleres</span
+              ><span class="marquee__word">Cursos</span
+              ><span class="marquee__word">Concurso de relato</span
+              ><span class="marquee__word">Soria</span
+              ><span class="marquee__word">22–25 de abril</span>
+            </div>
+            <div class="marquee__group">
+              <span class="marquee__word">Charlas</span
+              ><span class="marquee__word">Talleres</span
+              ><span class="marquee__word">Cursos</span
+              ><span class="marquee__word">Concurso de relato</span
+              ><span class="marquee__word">Soria</span
+              ><span class="marquee__word">22–25 de abril</span>
+            </div>
+          </div>
+          <button
+            class="marquee__button"
+            type="button"
+            aria-pressed="false"
+            aria-label="Pausar la cinta de texto"
+          >
+            <i class="fa-solid fa-pause" aria-hidden="true"></i>
+          </button>
+        </div>
       </div>
-      <div class="marquee">
-        <div class="marquee__track" aria-hidden="true">
-          <div class="marquee__group">
-            <span class="marquee__word">Charlas</span
-            ><span class="marquee__word">Talleres</span
-            ><span class="marquee__word">Cursos</span
-            ><span class="marquee__word">Concurso de relato</span
-            ><span class="marquee__word">Soria</span
-            ><span class="marquee__word">22–25 de abril</span>
-          </div>
-          <div class="marquee__group">
-            <span class="marquee__word">Charlas</span
-            ><span class="marquee__word">Talleres</span
-            ><span class="marquee__word">Cursos</span
-            ><span class="marquee__word">Concurso de relato</span
-            ><span class="marquee__word">Soria</span
-            ><span class="marquee__word">22–25 de abril</span>
-          </div>
-        </div>
-        <button
-          class="marquee__button"
-          type="button"
-          aria-pressed="false"
-          aria-label="Pausar la cinta de texto"
+      <section class="agenda" aria-labelledby="titulo-agenda">
+        <h2 id="titulo-agenda" class="agenda__heading">
+          Cuatro días para pasar de la primera frase
+        </h2>
+        <ol class="agenda__days">
+          <li class="agenda__day" data-aos="fade-up">
+            <time class="agenda__date" datetime="2027-04-22">22</time>
+            <h3 class="agenda__weekday">Jueves</h3>
+            <ul class="agenda__sessions">
+              <li class="agenda__session">
+                <span class="agenda__time">11:00</span> La trama como mapa
+              </li>
+              <li class="agenda__session">
+                <span class="agenda__time">17:00</span> Escribir en la lengua de
+                otra casa
+              </li>
+              <li class="agenda__session">
+                <span class="agenda__time">19:30</span> Apertura: primeras
+                páginas en voz alta
+              </li>
+            </ul>
+          </li>
+          <li class="agenda__day" data-aos="fade-up" data-aos-delay="80">
+            <time class="agenda__date" datetime="2027-04-23">23</time>
+            <h3 class="agenda__weekday">Viernes</h3>
+            <ul class="agenda__sessions">
+              <li class="agenda__session">
+                <span class="agenda__time">10:30</span> Leer en voz alta para
+                corregir (I)
+              </li>
+              <li class="agenda__session">
+                <span class="agenda__time">17:00</span> Lo que un editor lee en
+                la primera página
+              </li>
+              <li class="agenda__session">
+                <span class="agenda__time">19:30</span> Día del Libro: un minuto
+                por persona
+              </li>
+            </ul>
+          </li>
+          <li class="agenda__day" data-aos="fade-up" data-aos-delay="160">
+            <time class="agenda__date" datetime="2027-04-24">24</time>
+            <h3 class="agenda__weekday">Sábado</h3>
+            <ul class="agenda__sessions">
+              <li class="agenda__session">
+                <span class="agenda__time">10:30</span> Leer en voz alta para
+                corregir (II)
+              </li>
+              <li class="agenda__session">
+                <span class="agenda__time">12:30</span> Finales que no cierran
+              </li>
+              <li class="agenda__session">
+                <span class="agenda__time">19:00</span> Fallo del concurso y
+                lectura del relato ganador
+              </li>
+            </ul>
+          </li>
+          <li class="agenda__day" data-aos="fade-up" data-aos-delay="240">
+            <time class="agenda__date" datetime="2027-04-25">25</time>
+            <h3 class="agenda__weekday">Domingo</h3>
+            <ul class="agenda__sessions">
+              <li class="agenda__session">
+                <span class="agenda__time">10:30</span> Microrrelato: escribir
+                con lo que falta
+              </li>
+              <li class="agenda__session">
+                <span class="agenda__time">13:00</span> Cierre: la frase
+                siguiente
+              </li>
+            </ul>
+          </li>
+        </ol>
+        <a class="agenda__link" href="./participa.html#titulo-programa"
+          >Ver el programa con horarios y salas</a
         >
-          <i class="fa-solid fa-pause" aria-hidden="true"></i>
-        </button>
-      </div>
+      </section>
+
+      <section class="contest" aria-labelledby="titulo-concurso">
+        <div class="contest__inner">
+          <div class="contest__content" data-aos="fade-up">
+            <h2 id="titulo-concurso" class="contest__heading">
+              Tu relato puede acabar leído en voz alta
+            </h2>
+            <p class="contest__deadline" data-deadline="2027-02-28">
+              Puedes presentar tu relato hasta el 28 de febrero de 2027.
+            </p>
+            <dl class="contest__facts">
+              <div class="contest__fact">
+                <dt class="contest__term">Extensión</dt>
+                <dd class="contest__value">Hasta 3.000 palabras</dd>
+              </div>
+              <div class="contest__fact">
+                <dt class="contest__term">Tema</dt>
+                <dd class="contest__value">Libre e inédito</dd>
+              </div>
+              <div class="contest__fact">
+                <dt class="contest__term">Primer premio</dt>
+                <dd class="contest__value">3.000 euros y antología</dd>
+              </div>
+              <div class="contest__fact">
+                <dt class="contest__term">Lectura</dt>
+                <dd class="contest__value">Sin firma, por un jurado de tres</dd>
+              </div>
+            </dl>
+            <div class="contest__actions">
+              <a
+                class="contest__button"
+                href="./participa.html#titulo-inscripcion"
+                >Presentar un relato</a
+              >
+              <a class="contest__secondary" href="./participa.html#titulo-bases"
+                >Leer las bases</a
+              >
+            </div>
+          </div>
+          <picture class="contest__dot" data-aos="zoom-in">
+            <source
+              srcset="
+                ./assets/images/lomos.jpg?as=webp&width=500 500w,
+                ./assets/images/lomos.jpg?as=webp&width=900 900w
+              "
+              sizes="(min-width: 896px) 26rem, 70vw"
+              type="image/webp"
+            />
+            <img
+              class="contest__photo"
+              src="./assets/images/lomos.jpg?width=900"
+              alt="Lomos de libros antiguos encuadernados en tela"
+              width="900"
+              height="600"
+              loading="lazy"
+            />
+          </picture>
+        </div>
+      </section>
+
+      <figure class="statement" data-aos="fade-up">
+        <blockquote class="statement__quote">
+          No pedimos a nadie que traiga un libro. Pedimos que traiga la página
+          en la que se quedó.
+        </blockquote>
+        <figcaption class="statement__caption">
+          Inés Aranda, directora de las jornadas.
+          <a class="statement__link" href="./articulo.html"
+            >Leer el artículo completo</a
+          >
+        </figcaption>
+      </figure>
     </main>
     <include src="./views/footer.html"></include>
     <script type="module" src="./assets/scripts/main.js"></script>

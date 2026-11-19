@@ -9,6 +9,7 @@ import AOS from "aos";
 import "bootstrap/js/dist/collapse";
 import "bootstrap/js/dist/tab";
 
+import { initCountdown } from "./countdown";
 import { initMarquee } from "./marquee";
 import { initNav } from "./nav";
 import { initPoster } from "./poster";
@@ -26,6 +27,7 @@ AOS.init({
   disable: window.matchMedia("(prefers-reduced-motion: reduce)").matches,
 });
 
+initCountdown();
 initMarquee();
 initNav();
 initPoster();

@@ -1,0 +1,36 @@
+/** @define statement */
+@use "../abstracts" as *;
+
+@layer components {
+  // La idea de las jornadas a tamaño de cartel: aquí el texto es la imagen
+  .statement {
+    @include page-width;
+
+    padding-block: spacing(10) spacing(6);
+    margin-block: 0;
+    container: statement / inline-size;
+
+    &__quote {
+      max-width: 22ch;
+      margin: 0 0 spacing(3);
+      font-family: font("display");
+      font-size: clamp(2rem, 7.5cqi, 5rem);
+      font-weight: 700;
+      line-height: 1.05;
+      color: color("brand");
+      letter-spacing: -0.03em;
+      text-wrap: balance;
+    }
+
+    &__caption {
+      font-size: rem(18);
+    }
+
+    &__link {
+      font-weight: 700;
+      text-decoration-thickness: 2px;
+      text-decoration-color: color("coral");
+      text-underline-offset: 0.25em;
+    }
+  }
+}
