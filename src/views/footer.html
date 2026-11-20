@@ -1,46 +1,70 @@
 <footer class="footer">
-  <p class="footer__contact">
-    ¿Dudas? Escríbenos a
-    <a class="footer__link" href="mailto:hola@puntoyseguido.example"
-      >hola@puntoyseguido.example</a
-    >
-  </p>
-  <div class="footer__bar">
-    <include src="./views/logo.html"></include>
-    <nav class="footer__nav" aria-label="Pie de página">
-      <a class="footer__nav-link" href="./index.html">Portada</a>
-      <a class="footer__nav-link" href="./ponentes.html">Ponentes</a>
-      <a class="footer__nav-link" href="./articulo.html">Artículo</a>
-      <a class="footer__nav-link" href="./participa.html">Participa</a>
-    </nav>
-    <ul class="footer__social">
-      <li>
-        <a
-          class="footer__icon"
-          href="https://www.instagram.com/"
-          aria-label="Instagram"
+  <div class="footer__inner">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="footer__wordmark" href="./index.html">Punto y seguido</a>
+        <p class="footer__contact">
+          ¿Dudas? Escríbenos a
+          <a class="footer__mail" href="mailto:hola@puntoyseguido.example"
+            >hola@puntoyseguido.example</a
+          >
+        </p>
+      </div>
+      <div class="footer__links">
+        <nav class="footer__nav" aria-label="Pie de página">
+          <a class="footer__nav-link" href="./index.html">Portada</a>
+          <a class="footer__nav-link" href="./ponentes.html">Ponentes</a>
+          <a class="footer__nav-link" href="./articulo.html">Artículo</a>
+          <a class="footer__nav-link" href="./participa.html">Participa</a>
+        </nav>
+        <ul class="footer__social">
+          <li>
+            <a
+              class="footer__icon"
+              href="https://www.instagram.com/"
+              aria-label="Instagram"
+            >
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+          </li>
+          <li>
+            <a
+              class="footer__icon"
+              href="https://bsky.app/"
+              aria-label="Bluesky"
+            >
+              <i class="fa-brands fa-bluesky" aria-hidden="true"></i>
+            </a>
+          </li>
+          <li>
+            <a
+              class="footer__icon"
+              href="https://www.youtube.com/"
+              aria-label="YouTube"
+            >
+              <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__notes">
+      <p class="footer__note">
+        Evento ficticio creado para una práctica universitaria: las jornadas,
+        sus ponentes y el concurso no existen, y cualquier parecido con personas
+        o entidades reales es casual.
+      </p>
+      <p class="footer__note">
+        Autor: Rafael Larrea.
+        <abbr class="footer__abbr" title="Prueba de evaluación continua"
+          >PEC</abbr
         >
-          <i class="fa-brands fa-instagram" aria-hidden="true"></i>
-        </a>
-      </li>
-      <li>
-        <a class="footer__icon" href="https://bsky.app/" aria-label="Bluesky">
-          <i class="fa-brands fa-bluesky" aria-hidden="true"></i>
-        </a>
-      </li>
-      <li>
-        <a
-          class="footer__icon"
-          href="https://www.youtube.com/"
-          aria-label="YouTube"
-        >
-          <i class="fa-brands fa-youtube" aria-hidden="true"></i>
-        </a>
-      </li>
-    </ul>
+        2 de Herramientas
+        <abbr class="footer__abbr" title="HyperText Markup Language">HTML</abbr>
+        y
+        <abbr class="footer__abbr" title="Cascading Style Sheets">CSS</abbr>
+        II, Universitat Oberta de Catalunya (UOC).
+      </p>
+    </div>
   </div>
-  <p class="footer__legal">
-    Punto y seguido es un evento ficticio creado para una práctica de la
-    Universitat Oberta de Catalunya.
-  </p>
 </footer>

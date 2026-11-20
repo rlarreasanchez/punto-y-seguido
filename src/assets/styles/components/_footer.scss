@@ -1,45 +1,66 @@
+/** @define footer */
 @use "../abstracts" as *;
 
 @layer components {
   .footer {
-    @include page-width;
+    // Redefine el color de foco global de _browser.scss, invisible sobre `brand`
+    /* stylelint-disable-next-line plugin/selector-bem-pattern -- la propiedad pertenece a la página */
+    --page-focus: #{color("lime")};
 
-    padding-block: spacing(6) spacing(4);
-    color: color("brand");
-    text-align: center;
+    color: color("surface");
+    background-color: color("brand");
+
+    &__inner {
+      @include page-width;
+
+      padding-block: spacing(7) spacing(3);
+      container: footer / inline-size;
+    }
+
+    &__top {
+      display: flex;
+      flex-direction: column;
+      gap: spacing(5);
+    }
 
     &__contact {
-      margin: 0 0 spacing(6);
+      margin: spacing(2) 0 0;
       font-size: rem(18);
+      color: color("tint");
     }
 
-    &__link {
-      font-weight: 600;
-      color: inherit;
-      text-decoration-thickness: 2px;
-      text-decoration-color: color("coral");
-      text-underline-offset: 0.25em;
-    }
+    &__mail {
+      display: block;
+      width: fit-content;
+      margin-block-start: spacing(0.5);
+      font-family: font("display");
+      font-size: clamp(1.125rem, 5.5cqi, 1.5rem);
+      font-weight: 700;
+      line-height: 1.2;
+      color: color("surface");
+      letter-spacing: -0.02em;
+      overflow-wrap: anywhere;
+      text-decoration: underline color("coral") 3px;
+      text-underline-offset: 0.2em;
 
-    &__bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: spacing(3);
-      align-items: center;
-      justify-content: center;
-      padding-block: spacing(3);
-      border-block-start: 1px solid color("rule");
+      @include smooth(color, text-decoration-color);
 
-      @include mq("md") {
-        justify-content: space-between;
+      @include hover {
+        color: color("lime");
+        text-decoration-color: color("lime");
       }
+    }
+
+    &__links {
+      display: flex;
+      flex-direction: column;
+      gap: spacing(2);
     }
 
     &__nav {
       display: flex;
       flex-wrap: wrap;
-      gap: spacing(1) spacing(2);
-      justify-content: center;
+      gap: spacing(0.5) spacing(3);
     }
 
     &__nav-link {
@@ -49,24 +70,20 @@
       text-decoration: underline transparent 2px;
       text-underline-offset: 0.35em;
 
-      @include smooth(text-decoration-color);
+      @include smooth(color, text-decoration-color);
 
       @include hover {
-        color: inherit;
-        text-decoration-color: color("coral");
+        color: color("lime");
+        text-decoration-color: color("lime");
       }
     }
 
     &__social {
       display: flex;
-      gap: spacing(0.5);
+      gap: spacing(1);
       padding: 0;
       margin: 0;
       list-style: none;
-
-      @include mq("md") {
-        margin-inline-end: rem(-12);
-      }
     }
 
     &__icon {
@@ -75,24 +92,85 @@
       justify-content: center;
       width: rem(44);
       height: rem(44);
-      font-size: rem(20);
+      font-size: rem(18);
       color: inherit;
       text-decoration: none;
+      border: 1px solid rgb(255 255 255 / 40%);
       border-radius: 50%;
 
-      @include smooth(background-color, color, transform);
+      @include smooth(background-color, border-color, color, transform);
 
       @include hover {
-        color: color("surface");
-        background-color: color("brand");
+        color: color("ink");
+        background-color: color("lime");
+        border-color: color("lime");
         transform: translateY(-3px);
       }
     }
 
-    &__legal {
+    // Llena el ancho en móvil y se detiene en un tamaño proporcionado al resto del footer
+    &__wordmark {
+      display: block;
+      font-family: font("display");
+      font-size: clamp(2rem, 13cqi, 3.5rem);
+      font-weight: 800;
+      line-height: 1;
+      color: inherit;
+      letter-spacing: -0.035em;
+      white-space: nowrap;
+      text-decoration: none;
+
+      &::after {
+        @include title-dot;
+        @include smooth(transform);
+      }
+
+      @include hover {
+        color: inherit;
+
+        &::after {
+          transform: scale(1.5);
+        }
+      }
+    }
+
+    &__notes {
+      display: grid;
+      gap: spacing(1.5) spacing(5);
+      padding-block-start: spacing(2.5);
+      margin-block-start: spacing(6);
+      border-block-start: 1px solid rgb(255 255 255 / 25%);
+    }
+
+    &__note {
+      max-width: 62ch;
       margin: 0;
       font-size: rem(14);
-      color: color("ink-soft");
+      line-height: 1.5;
+      color: color("tint");
+    }
+
+    &__abbr {
+      text-decoration: underline dotted 1px;
+      text-underline-offset: 0.2em;
+    }
+
+    @container footer (min-width: 48rem) {
+      &__notes {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      &__top {
+        flex-direction: row;
+        gap: spacing(6);
+        align-items: flex-end;
+        justify-content: space-between;
+      }
+
+      &__links {
+        flex: none;
+        align-items: flex-end;
+      }
     }
   }
 }
