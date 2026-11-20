@@ -7,7 +7,7 @@
   padding-block: spacing(8);
 
   &__title {
-    margin: 0 0 spacing(6);
+    margin: 0 0 spacing(2);
     font-size: clamp(2.5rem, 6vw, 4rem);
     color: color("brand");
     text-align: center;
@@ -15,5 +15,13 @@
 
   &__title::after {
     @include title-dot;
+  }
+
+  &__intro {
+    max-width: 38rem;
+    margin: 0 auto spacing(6);
+    font-size: rem(20);
+    text-align: center;
+    text-wrap: balance;
   }
 }

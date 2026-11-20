@@ -9,6 +9,7 @@
 
     flex: 1 1 100%;
     container: speaker / inline-size;
+    scroll-margin-block-start: spacing(12);
 
     @include mq("sm") {
       flex: 0 1 calc((100% - #{spacing(3)}) / 2);
@@ -110,6 +111,26 @@
       color: color("brand-deep");
       background-color: color("tint");
       border-radius: 0.75rem;
+    }
+
+    &__about {
+      margin: 0;
+      font-size: rem(15);
+      line-height: 1.4;
+    }
+
+    &__when {
+      margin: 0;
+      font-size: rem(15);
+      font-weight: 700;
+      font-variant-numeric: lining-nums;
+      color: color("brand");
+    }
+
+    // Al llegar desde la guía la tarjeta elegida se señala
+    &:target &__card {
+      outline: 3px solid color("brand");
+      outline-offset: 3px;
     }
 
     @media (hover: hover) {

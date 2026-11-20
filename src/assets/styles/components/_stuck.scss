@@ -1,0 +1,123 @@
+/** @define stuck */
+@use "../abstracts" as *;
+
+@layer components {
+  // Guía para elegir sesión según el problema
+  .stuck {
+    padding: spacing(5) spacing(2.5);
+    margin-block-start: spacing(8);
+    container: stuck / inline-size;
+    color: color("surface");
+    background-color: color("brand");
+    border-radius: 1rem;
+
+    &__heading {
+      padding-inline: spacing(1.5);
+      margin: 0 0 spacing(1.5);
+      font-size: clamp(2rem, 7cqi, 3.75rem);
+      font-weight: 800;
+      color: inherit;
+      letter-spacing: -0.03em;
+      text-wrap: balance;
+    }
+
+    &__intro {
+      max-width: 40rem;
+      padding-inline: spacing(1.5);
+      margin: 0 0 spacing(4);
+      font-size: rem(18);
+    }
+
+    &__list {
+      padding: 0;
+      margin: 0 0 spacing(4);
+      list-style: none;
+    }
+
+    &__item + &__item {
+      border-block-start: 1px solid rgb(255 255 255 / 24%);
+    }
+
+    &__row {
+      @include smooth(background-color, color);
+
+      display: flex;
+      flex-direction: column;
+      gap: spacing(1);
+      padding: spacing(2) spacing(1.5);
+      color: inherit;
+      text-decoration: none;
+      border-radius: 0.75rem;
+
+      @include hover {
+        color: color("ink");
+        background-color: color("lime");
+      }
+    }
+
+    &__problem {
+      font-family: font("display");
+      font-size: rem(24);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    &__answer {
+      display: flex;
+      gap: spacing(1.5);
+      align-items: center;
+      font-size: rem(15);
+      line-height: 1.3;
+    }
+
+    &__face {
+      flex: none;
+      width: rem(44);
+      height: rem(44);
+      object-fit: cover;
+      border-radius: 50%;
+    }
+
+    &__session {
+      display: block;
+      font-weight: 700;
+    }
+
+    &__action {
+      @include smooth(background-color, transform);
+
+      display: inline-block;
+      padding: spacing(1.75) spacing(4);
+      margin-inline-start: spacing(1.5);
+      font-weight: 700;
+      color: color("ink");
+      text-decoration: none;
+      background-color: color("lime");
+      border-radius: 2rem;
+
+      @include hover {
+        background-color: color("surface");
+        transform: translateY(-3px);
+      }
+    }
+
+    @container stuck (min-width: 44rem) {
+      &__row {
+        flex-direction: row;
+        gap: spacing(4);
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      &__problem {
+        flex: 1 1 50%;
+        font-size: rem(30);
+      }
+
+      &__answer {
+        flex: 1 1 50%;
+      }
+    }
+  }
+}

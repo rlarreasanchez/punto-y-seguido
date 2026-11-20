@@ -35,8 +35,13 @@
     <include src="./views/header.html"></include>
     <main id="contenido" class="speakers-page">
       <h1 class="speakers-page__title" data-aos="fade-up">Ponentes</h1>
+      <p class="speakers-page__intro" data-aos="fade-up">
+        Seis personas que llevan años peleándose con la frase siguiente. Cada
+        una viene con una charla, un taller o un curso, y con una forma propia
+        de desatascar un texto.
+      </p>
       <ul class="speakers">
-        <li class="speaker speaker--brand" data-aos="fade-up">
+        <li id="amara-diallo" class="speaker speaker--brand" data-aos="fade-up">
           <article class="speaker__card">
             <picture class="speaker__media">
               <source
@@ -65,10 +70,16 @@
               <p class="speaker__talk">
                 Charla: «Escribir en la lengua de otra casa»
               </p>
+              <p class="speaker__about">
+                Qué se gana y qué se pierde al contar una historia en un idioma
+                que no es el de la infancia.
+              </p>
+              <p class="speaker__when">Jueves 22, 17:00 · Sala de lectura</p>
             </div>
           </article>
         </li>
         <li
+          id="tomas-arregui"
           class="speaker speaker--coral"
           data-aos="fade-up"
           data-aos-delay="100"
@@ -101,10 +112,16 @@
               <p class="speaker__talk">
                 Charla: «Lo que un editor lee en la primera página»
               </p>
+              <p class="speaker__about">
+                Un recorrido por los primeros párrafos que invitan a seguir
+                leyendo y por los que cierran el manuscrito.
+              </p>
+              <p class="speaker__when">Viernes 23, 17:00 · Sala de lectura</p>
             </div>
           </article>
         </li>
         <li
+          id="carmen-villalba"
           class="speaker speaker--lime"
           data-aos="fade-up"
           data-aos-delay="200"
@@ -135,10 +152,19 @@
                 gana en el último párrafo.
               </p>
               <p class="speaker__talk">Taller: «Finales que no cierran»</p>
+              <p class="speaker__about">
+                Trae un relato sin terminar y prueba tres salidas que no lo
+                expliquen todo.
+              </p>
+              <p class="speaker__when">Sábado 24, 12:30 · Aula 1</p>
             </div>
           </article>
         </li>
-        <li class="speaker speaker--brand" data-aos="fade-up">
+        <li
+          id="hugo-mercader"
+          class="speaker speaker--brand"
+          data-aos="fade-up"
+        >
           <article class="speaker__card">
             <picture class="speaker__media">
               <source
@@ -165,10 +191,16 @@
                 antes de escribir una línea.
               </p>
               <p class="speaker__talk">Taller: «La trama como mapa»</p>
+              <p class="speaker__about">
+                Se dibuja la trama en una hoja para ver por dónde se pierde
+                antes de reescribirla.
+              </p>
+              <p class="speaker__when">Jueves 22, 11:00 · Aula 1</p>
             </div>
           </article>
         </li>
         <li
+          id="lucia-ferran"
           class="speaker speaker--coral"
           data-aos="fade-up"
           data-aos-delay="100"
@@ -201,10 +233,18 @@
               <p class="speaker__talk">
                 Curso: «Leer en voz alta para corregir»
               </p>
+              <p class="speaker__about">
+                Dos sesiones para oír lo que el ojo no ve: repeticiones,
+                tropiezos y frases sin aire.
+              </p>
+              <p class="speaker__when">
+                Viernes 23 y sábado 24, 10:30 · Aula 2
+              </p>
             </div>
           </article>
         </li>
         <li
+          id="ruben-salcedo"
           class="speaker speaker--lime"
           data-aos="fade-up"
           data-aos-delay="200"
@@ -237,10 +277,151 @@
               <p class="speaker__talk">
                 Curso: «Microrrelato: escribir con lo que falta»
               </p>
+              <p class="speaker__about">
+                Se reescribe una página hasta dejarla en cien palabras sin que
+                se pierda la historia.
+              </p>
+              <p class="speaker__when">Domingo 25, 10:30 · Aula 2</p>
             </div>
           </article>
         </li>
       </ul>
+      <section class="stuck" data-aos="fade-up" aria-labelledby="titulo-atasco">
+        <h2 id="titulo-atasco" class="stuck__heading">
+          ¿Dónde se te atasca el texto?
+        </h2>
+        <p class="stuck__intro">
+          El programa se piensa desde el momento en que un texto se para. Busca
+          el tuyo y te decimos a qué sesión venir.
+        </p>
+        <ul class="stuck__list">
+          <li class="stuck__item">
+            <a class="stuck__row" href="#tomas-arregui">
+              <span class="stuck__problem">El principio no arranca</span>
+              <span class="stuck__answer">
+                <img
+                  class="stuck__face"
+                  src="./assets/images/tomas-arregui.jpg?as=webp&width=96&height=96&fit=cover"
+                  alt=""
+                  width="44"
+                  height="44"
+                  loading="lazy"
+                />
+                <span
+                  ><span class="stuck__session"
+                    >Lo que un editor lee en la primera página</span
+                  >
+                  Tomás Arregui</span
+                >
+              </span>
+            </a>
+          </li>
+          <li class="stuck__item">
+            <a class="stuck__row" href="#hugo-mercader">
+              <span class="stuck__problem">La trama se me pierde</span>
+              <span class="stuck__answer">
+                <img
+                  class="stuck__face"
+                  src="./assets/images/hugo-mercader.jpg?as=webp&width=96&height=96&fit=cover"
+                  alt=""
+                  width="44"
+                  height="44"
+                  loading="lazy"
+                />
+                <span
+                  ><span class="stuck__session">La trama como mapa</span> Hugo
+                  Mercader</span
+                >
+              </span>
+            </a>
+          </li>
+          <li class="stuck__item">
+            <a class="stuck__row" href="#carmen-villalba">
+              <span class="stuck__problem">El final no llega</span>
+              <span class="stuck__answer">
+                <img
+                  class="stuck__face"
+                  src="./assets/images/carmen-villalba.jpg?as=webp&width=96&height=96&fit=cover"
+                  alt=""
+                  width="44"
+                  height="44"
+                  loading="lazy"
+                />
+                <span
+                  ><span class="stuck__session">Finales que no cierran</span>
+                  Carmen Villalba</span
+                >
+              </span>
+            </a>
+          </li>
+          <li class="stuck__item">
+            <a class="stuck__row" href="#lucia-ferran">
+              <span class="stuck__problem">En la cabeza sonaba mejor</span>
+              <span class="stuck__answer">
+                <img
+                  class="stuck__face"
+                  src="./assets/images/lucia-ferran.jpg?as=webp&width=96&height=96&fit=cover"
+                  alt=""
+                  width="44"
+                  height="44"
+                  loading="lazy"
+                />
+                <span
+                  ><span class="stuck__session"
+                    >Leer en voz alta para corregir</span
+                  >
+                  Lucía Ferrán</span
+                >
+              </span>
+            </a>
+          </li>
+          <li class="stuck__item">
+            <a class="stuck__row" href="#ruben-salcedo">
+              <span class="stuck__problem">Me sobran palabras</span>
+              <span class="stuck__answer">
+                <img
+                  class="stuck__face"
+                  src="./assets/images/ruben-salcedo.jpg?as=webp&width=96&height=96&fit=cover"
+                  alt=""
+                  width="44"
+                  height="44"
+                  loading="lazy"
+                />
+                <span
+                  ><span class="stuck__session"
+                    >Microrrelato: escribir con lo que falta</span
+                  >
+                  Rubén Salcedo</span
+                >
+              </span>
+            </a>
+          </li>
+          <li class="stuck__item">
+            <a class="stuck__row" href="#amara-diallo">
+              <span class="stuck__problem">Escribo entre dos lenguas</span>
+              <span class="stuck__answer">
+                <img
+                  class="stuck__face"
+                  src="./assets/images/amara-diallo.jpg?as=webp&width=96&height=96&fit=cover"
+                  alt=""
+                  width="44"
+                  height="44"
+                  loading="lazy"
+                />
+                <span
+                  ><span class="stuck__session"
+                    >Escribir en la lengua de otra casa</span
+                  >
+                  Amara Diallo</span
+                >
+              </span>
+            </a>
+          </li>
+        </ul>
+        <a class="stuck__action" href="./participa.html#titulo-inscripcion"
+          >Reservar mi plaza</a
+        >
+      </section>
     </main>
     <include src="./views/footer.html"></include>
     <script type="module" src="./assets/scripts/main.js"></script>
