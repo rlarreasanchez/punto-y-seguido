@@ -9,7 +9,6 @@
 
     flex: 1 1 100%;
     container: speaker / inline-size;
-    scroll-margin-block-start: spacing(12);
 
     @include mq("sm") {
       flex: 0 1 calc((100% - #{spacing(3)}) / 2);

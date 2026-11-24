@@ -16,6 +16,9 @@
 // Lo que dibuja el navegador también lleva los colores de la marca
 :root {
   accent-color: color("brand");
+
+  // Los enlaces a secciones se detienen por debajo de la cabecera fija
+  scroll-padding-block-start: spacing(12);
   scrollbar-color: color("brand") color("tint");
 }
 
