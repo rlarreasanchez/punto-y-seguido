@@ -1,4 +1,22 @@
-# Punto y seguido · Jornadas y concurso literario
+<p align="center">
+  <img src=".github/assets/header.png" alt="Punto y seguido en ordenador, tableta y móvil" width="100%">
+</p>
+
+<h1 align="center">Punto y seguido · Jornadas y concurso literario</h1>
+
+<p align="center">
+  Sitio web de <strong>Punto y seguido</strong>, unas jornadas y concurso literario, creado para la PEC 2 de <em>Herramientas HTML y CSS II</em> (UOC).
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/Sass-CC6699?logo=sass&logoColor=white" alt="Sass">
+  <img src="https://img.shields.io/badge/Bootstrap_5-7952B3?logo=bootstrap&logoColor=white" alt="Bootstrap 5">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Parcel-21374B?logo=parcel&logoColor=white" alt="Parcel">
+</p>
+
+---
 
 Sitio web de **Punto y seguido**, unas jornadas y concurso literario. Es la PEC 2 de la asignatura Herramientas HTML y CSS II del [Máster Universitario en Desarrollo de Sitios y Aplicaciones Web](https://estudis.uoc.edu/es/masters-universitarios/desarrollo-sitios-aplicaciones-web/presentacion) de la [UOC](https://www.uoc.edu).
 
@@ -6,22 +24,34 @@ El proyecto parte del [UOC Boilerplate](https://github.com/uoc-advanced-html-css
 
 ## Páginas
 
-| Página | Archivo | Contenido |
-| --- | --- | --- |
-| Portada | `src/index.html` | Presentación de las jornadas y el concurso. |
-| Ponentes | `src/ponentes.html` | Listado de las personas invitadas. |
-| Artículo | `src/articulo.html` | «Lo que viene después del punto», con pasos, citas y componentes centrados. |
+| Página    | Archivo              | Contenido                                                                                     |
+| --------- | -------------------- | --------------------------------------------------------------------------------------------- |
+| Portada   | `src/index.html`     | Presentación, agenda, banda del concurso con cuenta atrás, cita de la directora y galería.    |
+| Ponentes  | `src/ponentes.html`  | Introducción, detalle de cada sesión y guía para elegir ponente según dónde se atasca el texto. |
+| Artículo  | `src/articulo.html`  | «Lo que viene después del punto», con pasos, citas y componentes centrados.                   |
 | Participa | `src/participa.html` | Programa por días en pestañas, bases del concurso en un acordeón y formulario de inscripción. |
 
 ## Características
 
-- **Bootstrap 5** (pestañas, acordeón, validación de formularios) importado en capas `@layer` junto a los componentes y el artículo.
-- **Sass/SCSS** con arquitectura por carpetas: `abstracts`, `base`, `components` y `layouts`.
+- **Bootstrap 5** (pestañas, acordeón, validación de formularios) y **Swiper** importados en capas `@layer` (`bootstrap, swiper, components, page`), de modo que los estilos propios siempre ganan.
+- **BEM + Sass**: un bloque por fichero con `/** @define bloque */`, validado con `stylelint-selector-bem-pattern`.
 - **Formulario de inscripción** validado con los estilos de Bootstrap y enviado a [Netlify Forms](https://docs.netlify.com/forms/setup/) sin salir de la página (`src/assets/scripts/signup.js`). Sin JavaScript, el formulario se envía de la forma habitual.
 - **Parciales HTML** (`src/views/`) para cabecera, pie y logotipo, con `posthtml-include`.
-- Tipografías autoalojadas con Fontsource (Young Serif y Literata) e iconos de Font Awesome.
+- **Galería de la portada** con Swiper (`src/assets/scripts/gallery.js`): sin autoplay, se maneja con botones, puntos, teclado o gesto táctil. Sin JavaScript se muestra como una lista de imágenes (`_no-js.scss`).
+- **Cuenta atrás** del concurso (`countdown.js`): sin JavaScript queda la fecha escrita en el HTML.
+- **Pie en banda azul** con logotipo, aviso de evento y autoría.
+- Tipografías autoalojadas con Fontsource (Bricolage Grotesque y Schibsted Grotesk) e iconos de Font Awesome.
 - Transpilación y minificación de CSS, HTML y JS con Parcel, y transformación de imágenes con `sharp`.
 - Linting de estilos con Stylelint.
+- **Movimiento**: AOS al hacer scroll, entrada escalonada y cinta de texto con pausa y póster que sigue al puntero en la portada, y efectos hover solo con puntero. Todo respeta `prefers-reduced-motion`.
+
+## Dependencias
+
+- **Bootstrap 5**: navbar, pestañas, acordeón, formularios, botones, badges y alertas, importando solo esas partes.
+- **Font Awesome Free**: iconos de redes, flechas y controles.
+- **AOS**: animaciones de aparición al hacer scroll.
+- **Swiper**: carrusel de la galería de la portada (módulos A11y, Navigation y Pagination).
+- **@fontsource-variable**: Bricolage Grotesque y Schibsted Grotesk autoalojadas.
 
 ## Requisitos
 
@@ -40,13 +70,13 @@ El servidor de desarrollo se abre en <http://localhost:8123> con recarga automá
 
 ## Comandos
 
-| Comando | Descripción |
-| --- | --- |
-| `npm run dev` | Limpia cachés y arranca el servidor de desarrollo con recarga en vivo. |
-| `npm run build` | Genera la versión optimizada en `dist/`, lista para publicar. |
-| `npm run clean` | Elimina `dist/` y las carpetas de caché. |
-| `npm run lint:css` | Revisa los archivos `.scss` con Stylelint. |
-| `npm test` | Muestra un mensaje si el entorno funciona correctamente. |
+| Comando            | Descripción                                                            |
+| ------------------ | ---------------------------------------------------------------------- |
+| `npm run dev`      | Limpia cachés y arranca el servidor de desarrollo con recarga en vivo. |
+| `npm run build`    | Genera la versión optimizada en `dist/`, lista para publicar.          |
+| `npm run clean`    | Elimina `dist/` y las carpetas de caché.                               |
+| `npm run lint:css` | Revisa los archivos `.scss` con Stylelint.                             |
+| `npm test`         | Muestra un mensaje si el entorno funciona correctamente.               |
 
 ## Estructura
 
@@ -56,11 +86,11 @@ src/
 ├── views/                 # Parciales HTML (header, footer, logo)
 └── assets/
     ├── images/
-    ├── scripts/           # main.js · signup.js
+    ├── scripts/           # main.js · countdown · gallery · marquee · nav · poster · signup
     └── styles/
         ├── main.scss      # Punto de entrada
         ├── base/          # Fuentes y estilos de página
-        ├── components/    # Cabecera, pie, programa, sesión, ponentes, inscripción…
+        ├── components/    # Cabecera, pie, agenda, concurso, galería, programa, sesión, ponentes, inscripción…
         └── layouts/       # Portada, ponentes, artículo y participa
 ```
 
