@@ -18,3 +18,14 @@
 .no-js .marquee__button {
   display: none;
 }
+
+// Sin JavaScript la galería no se desliza: las imágenes se muestran en rejilla
+.no-js .gallery__wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1.5rem;
+}
+
+.no-js .gallery__controls {
+  display: none;
+}

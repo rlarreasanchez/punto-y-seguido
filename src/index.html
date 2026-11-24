@@ -306,6 +306,127 @@
         </div>
       </section>
 
+      <section class="gallery" aria-labelledby="titulo-galeria">
+        <h2 id="titulo-galeria" class="gallery__heading">
+          Papel, tinta y mesas de trabajo
+        </h2>
+        <div class="gallery__carousel" data-aos="fade-up">
+          <div class="gallery__viewport swiper">
+            <div class="gallery__wrapper swiper-wrapper">
+              <figure class="gallery__slide swiper-slide">
+                <picture>
+                  <source
+                    srcset="
+                      ./assets/images/pluma.jpg?as=webp&width=480 480w,
+                      ./assets/images/pluma.jpg?as=webp&width=800 800w
+                    "
+                    sizes="(min-width: 1024px) 28rem, (min-width: 768px) 45vw, 85vw"
+                    type="image/webp"
+                  />
+                  <img
+                    class="gallery__photo"
+                    src="./assets/images/pluma.jpg?width=800"
+                    alt="Una pluma estilográfica escribiendo a mano sobre papel"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                  />
+                </picture>
+                <figcaption class="gallery__caption">
+                  Escribir a mano, sin prisa
+                </figcaption>
+              </figure>
+              <figure class="gallery__slide swiper-slide">
+                <picture>
+                  <source
+                    srcset="
+                      ./assets/images/lomos.jpg?as=webp&width=480 480w,
+                      ./assets/images/lomos.jpg?as=webp&width=800 800w
+                    "
+                    sizes="(min-width: 1024px) 28rem, (min-width: 768px) 45vw, 85vw"
+                    type="image/webp"
+                  />
+                  <img
+                    class="gallery__photo"
+                    src="./assets/images/lomos.jpg?width=800"
+                    alt="Lomos de libros antiguos encuadernados en tela"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                  />
+                </picture>
+                <figcaption class="gallery__caption">
+                  Libros que empezaron siendo una página
+                </figcaption>
+              </figure>
+              <figure class="gallery__slide swiper-slide">
+                <picture>
+                  <source
+                    srcset="
+                      ./assets/images/biblioteca.jpg?as=webp&width=480 480w,
+                      ./assets/images/biblioteca.jpg?as=webp&width=800 800w
+                    "
+                    sizes="(min-width: 1024px) 28rem, (min-width: 768px) 45vw, 85vw"
+                    type="image/webp"
+                  />
+                  <img
+                    class="gallery__photo"
+                    src="./assets/images/biblioteca.jpg?width=800"
+                    alt="Estanterías curvas de una biblioteca repletas de libros de colores"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                  />
+                </picture>
+                <figcaption class="gallery__caption">
+                  Estanterías para perderse
+                </figcaption>
+              </figure>
+              <figure class="gallery__slide swiper-slide">
+                <picture>
+                  <source
+                    srcset="
+                      ./assets/images/cuaderno.jpg?as=webp&width=480 480w,
+                      ./assets/images/cuaderno.jpg?as=webp&width=800 800w
+                    "
+                    sizes="(min-width: 1024px) 28rem, (min-width: 768px) 45vw, 85vw"
+                    type="image/webp"
+                  />
+                  <img
+                    class="gallery__photo"
+                    src="./assets/images/cuaderno.jpg?width=800"
+                    alt="Un libro abierto con una pluma y un cuaderno con notas manuscritas sobre una mesa"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                  />
+                </picture>
+                <figcaption class="gallery__caption">
+                  La mesa de trabajo, con el cuaderno abierto
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="gallery__controls">
+            <button
+              class="gallery__button gallery__button--prev"
+              type="button"
+              aria-label="Imagen anterior"
+            >
+              <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+            </button>
+            <div class="gallery__pagination"></div>
+            <button
+              class="gallery__button gallery__button--next"
+              type="button"
+              aria-label="Imagen siguiente"
+            >
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+
       <figure class="statement" data-aos="fade-up">
         <blockquote class="statement__quote">
           No pedimos a nadie que traiga un libro. Pedimos que traiga la página

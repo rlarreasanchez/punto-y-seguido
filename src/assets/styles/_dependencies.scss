@@ -13,11 +13,17 @@
 @use "@fortawesome/fontawesome-free/scss/brands";
 
 // AOS (Animate On Scroll): animaciones de aparición al hacer scroll
+@use "sass:meta";
 @use "aos/dist/aos.css";
 
 // Orden de las capas de cascada: Bootstrap siempre pierde frente a lo propio,
 // sin importar la especificidad de sus selectores.
-@layer bootstrap, components, page;
+@layer bootstrap, swiper, components, page;
+
+// Swiper: solo su CSS base, dentro de su capa para que lo propio siempre gane
+@layer swiper {
+  @include meta.load-css("swiper/swiper.css");
+}
 
 // Bootstrap 5: solo las partes que se usan
 // Bootstrap todavía se distribuye para @import, por eso no se puede cargar con @use.

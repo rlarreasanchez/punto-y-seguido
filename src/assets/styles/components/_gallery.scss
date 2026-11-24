@@ -1,0 +1,120 @@
+/** @define gallery */
+@use "../abstracts" as *;
+
+@layer components {
+  // Galería de la portada: Swiper aporta el desplazamiento
+  .gallery {
+    @include page-width;
+
+    padding-block: spacing(6) 0;
+    container: gallery / inline-size;
+
+    &__heading {
+      max-width: 22ch;
+      margin: 0 0 spacing(5);
+      font-size: clamp(2.25rem, 7cqi, 4.5rem);
+      font-weight: 800;
+      color: color("brand");
+      letter-spacing: -0.03em;
+      text-wrap: balance;
+    }
+
+    &__heading::after {
+      @include title-dot;
+    }
+
+    &__viewport {
+      overflow: hidden;
+    }
+
+    &__slide {
+      margin: 0;
+    }
+
+    &__photo {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 1rem;
+    }
+
+    &__caption {
+      padding-block-start: spacing(1.5);
+      font-size: rem(16);
+      color: color("ink-soft");
+    }
+
+    &__controls {
+      display: flex;
+      gap: spacing(2);
+      align-items: center;
+      justify-content: space-between;
+      margin-block-start: spacing(3);
+    }
+
+    &__pagination {
+      display: flex;
+      flex-wrap: wrap;
+      gap: spacing(1);
+      align-items: center;
+      justify-content: center;
+    }
+
+    // El punto es pequeño, pero el botón conserva un área táctil de 24 px (WCAG 2.5.8)
+    &__bullet {
+      width: rem(24);
+      height: rem(24);
+      padding: 0;
+      cursor: pointer;
+      background: radial-gradient(
+        circle,
+        color("ink-soft") 0 rem(4),
+        transparent rem(5)
+      );
+      border: 0;
+    }
+
+    &__bullet--active {
+      background: radial-gradient(
+        circle,
+        color("coral") 0 rem(6),
+        transparent rem(7)
+      );
+    }
+
+    &__button {
+      @include smooth(background-color, color, opacity);
+
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: rem(48);
+      height: rem(48);
+      padding: 0;
+      color: color("brand");
+      cursor: pointer;
+      background-color: transparent;
+      border: 2px solid color("brand");
+      border-radius: 50%;
+
+      @include hover {
+        color: color("surface");
+        background-color: color("brand");
+      }
+    }
+
+    &__button--disabled {
+      pointer-events: none;
+      cursor: not-allowed;
+      opacity: 0.35;
+    }
+
+    &__button:focus-visible,
+    &__bullet:focus-visible {
+      outline: 3px solid color("brand");
+      outline-offset: 3px;
+    }
+  }
+}
