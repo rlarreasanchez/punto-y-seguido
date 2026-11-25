@@ -32,7 +32,28 @@
     "selector-max-compound-selectors": 3,
     "selector-max-specificity": "0,3,1",
     "selector-no-qualifying-type": true,
-    "selector-max-type": 0
+    "selector-max-type": 0,
+    "color-no-hex": true,
+    "declaration-property-unit-disallowed-list": {
+      "font-size": [
+        "px"
+      ]
+    },
+    "unit-allowed-list": [
+      "px",
+      "rem",
+      "em",
+      "%",
+      "vw",
+      "vh",
+      "dvh",
+      "cqi",
+      "fr",
+      "deg",
+      "ms",
+      "s",
+      "ch"
+    ]
   },
   "overrides": [
     {
@@ -52,6 +73,15 @@
       ],
       "rules": {
         "selector-max-specificity": "0,4,0"
+      }
+    },
+    {
+      "files": [
+        "src/assets/styles/_variables.scss"
+      ],
+      "rules": {
+        "color-no-hex": null,
+        "declaration-property-unit-disallowed-list": null
       }
     }
   ]

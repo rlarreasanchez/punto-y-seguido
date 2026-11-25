@@ -81,11 +81,11 @@
     font-size: functions.rem(15);
     color: functions.color("brand");
     text-decoration: none;
-    background-color: #fff;
+    background-color: functions.color("surface");
     border-radius: 50%;
 
     @include hover {
-      color: #fff;
+      color: functions.color("surface");
       background-color: functions.color("brand");
       transform: translateY(-2px);
     }

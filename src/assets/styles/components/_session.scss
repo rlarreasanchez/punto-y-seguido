@@ -81,7 +81,7 @@
       --session-ink: oklch(32% 0.13 var(--session-hue));
 
       color: var(--session-ink);
-      background-color: color-mix(in oklch, var(--session-ink) 14%, #fff);
+      background-color: color-mix(in oklch, var(--session-ink) 14%, #{color("surface")});
     }
 
     &__type--charla {
