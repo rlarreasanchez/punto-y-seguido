@@ -10,7 +10,7 @@
     container: agenda / inline-size;
 
     &__heading {
-      max-width: 22ch;
+      max-inline-size: 22ch;
       margin: 0 0 spacing(5);
       font-size: clamp(2.25rem, 7cqi, 4.5rem);
       font-weight: 800;

@@ -17,7 +17,7 @@
 
     &__track {
       display: flex;
-      width: max-content;
+      inline-size: max-content;
 
       @media (prefers-reduced-motion: no-preference) {
         animation: marquee-slide 36s linear infinite;
@@ -50,8 +50,8 @@
     }
 
     &__word::after {
-      width: rem(10);
-      height: rem(10);
+      inline-size: rem(10);
+      block-size: rem(10);
       margin-inline: spacing(3);
       content: "";
       background-color: color("coral");
@@ -62,7 +62,7 @@
       position: absolute;
       inset-block: 0;
       inset-inline-end: 0;
-      width: rem(56);
+      inline-size: rem(56);
       color: inherit;
       background-color: color("lime");
       border: 0;

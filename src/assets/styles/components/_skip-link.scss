@@ -4,8 +4,8 @@
 @layer components {
   .skip-link {
     position: absolute;
-    top: 0;
-    left: spacing(2);
+    inset-block-start: 0;
+    inset-inline-start: spacing(2);
     z-index: 10;
     padding: spacing(1) spacing(2);
     font-weight: 600;

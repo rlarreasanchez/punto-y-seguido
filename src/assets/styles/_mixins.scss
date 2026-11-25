@@ -15,7 +15,7 @@
 
 /// Ancho y márgenes laterales comunes a las páginas.
 @mixin page-width {
-  max-width: variables.$page-width;
+  max-inline-size: variables.$page-width;
   padding-inline: variables.$page-gutter;
   margin-inline: auto;
 }
@@ -23,8 +23,8 @@
 /// Punto redondo y de color tras un titular
 @mixin title-dot($color: functions.color("coral")) {
   display: inline-block;
-  width: 0.17em;
-  height: 0.17em;
+  inline-size: 0.17em;
+  block-size: 0.17em;
   margin-inline-start: 0.06em;
   content: "";
   background-color: $color;
@@ -76,8 +76,8 @@
 
     display: inline-grid;
     place-items: center;
-    width: 2.25rem;
-    height: 2.25rem;
+    inline-size: 2.25rem;
+    block-size: 2.25rem;
     font-size: functions.rem(15);
     color: functions.color("brand");
     text-decoration: none;
@@ -100,8 +100,8 @@
     }
 
     @media (pointer: coarse) {
-      width: 2.75rem;
-      height: 2.75rem;
+      inline-size: 2.75rem;
+      block-size: 2.75rem;
     }
 
     // En modo de alto contraste el fondo desaparece: se dibuja el botón

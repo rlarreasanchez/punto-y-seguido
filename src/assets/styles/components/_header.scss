@@ -24,15 +24,15 @@
     &__inner {
       @include page-width;
 
-      max-width: var(--page-header-width, #{variables.$page-width});
+      max-inline-size: var(--page-header-width, #{variables.$page-width});
     }
 
     &__toggle {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: rem(48);
-      height: rem(40);
+      inline-size: rem(48);
+      block-size: rem(40);
       padding: 0;
       color: inherit;
       border-color: currentcolor;
@@ -54,11 +54,11 @@
     // Subrayado que crece desde el centro al pasar el ratón
     &__link {
       position: relative;
-      width: fit-content; // En el menú móvil el subrayado solo cubre el texto
+      inline-size: fit-content; // En el menú móvil el subrayado solo cubre el texto
       color: inherit;
 
       @include mq("md") {
-        width: auto;
+        inline-size: auto;
       }
 
       @include hover {
@@ -71,7 +71,7 @@
         position: absolute;
         inset-block-end: spacing(0.5);
         inset-inline: 0;
-        height: 2px;
+        block-size: 2px;
         content: "";
         background-color: color("coral");
         border-radius: 2px;

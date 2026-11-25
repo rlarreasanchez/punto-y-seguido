@@ -11,7 +11,7 @@
     container: statement / inline-size;
 
     &__quote {
-      max-width: 22ch;
+      max-inline-size: 22ch;
       margin: 0 0 spacing(3);
       font-family: font("display");
       font-size: clamp(2rem, 7.5cqi, 5rem);

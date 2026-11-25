@@ -10,7 +10,7 @@
     container: gallery / inline-size;
 
     &__heading {
-      max-width: 22ch;
+      max-inline-size: 22ch;
       margin: 0 0 spacing(5);
       font-size: clamp(2.25rem, 7cqi, 4.5rem);
       font-weight: 800;
@@ -33,8 +33,8 @@
 
     &__photo {
       display: block;
-      width: 100%;
-      height: auto;
+      inline-size: 100%;
+      block-size: auto;
       aspect-ratio: 4 / 3;
       object-fit: cover;
       border-radius: 1rem;
@@ -64,8 +64,8 @@
 
     // El punto es pequeño, pero el botón conserva un área táctil de 24 px (WCAG 2.5.8)
     &__bullet {
-      width: rem(24);
-      height: rem(24);
+      inline-size: rem(24);
+      block-size: rem(24);
       padding: 0;
       cursor: pointer;
       background: radial-gradient(
@@ -90,8 +90,8 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: rem(48);
-      height: rem(48);
+      inline-size: rem(48);
+      block-size: rem(48);
       padding: 0;
       color: color("brand");
       cursor: pointer;

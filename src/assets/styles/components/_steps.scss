@@ -32,8 +32,8 @@
       inset-inline-start: spacing(1);
       display: grid;
       place-items: center;
-      width: rem(40);
-      height: rem(40);
+      inline-size: rem(40);
+      block-size: rem(40);
       font-family: font("display");
       font-size: rem(18);
       font-weight: 700;

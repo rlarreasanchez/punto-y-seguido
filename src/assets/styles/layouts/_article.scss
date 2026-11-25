@@ -30,14 +30,14 @@
     &__hero::before {
       inset-block-start: -30%;
       inset-inline-start: -6%;
-      width: 30vw;
+      inline-size: 30vw;
       aspect-ratio: 1;
     }
 
     &__hero::after {
       inset-block-end: -40%;
       inset-inline-end: -4%;
-      width: 22vw;
+      inline-size: 22vw;
       aspect-ratio: 1;
     }
 
@@ -45,8 +45,8 @@
       position: relative;
       z-index: 1;
       display: block;
-      width: rem(136);
-      height: rem(136);
+      inline-size: rem(136);
+      block-size: rem(136);
       margin: 0 auto spacing(3);
       overflow: hidden;
       background-color: color("coral");
@@ -56,8 +56,8 @@
 
     &__dot-photo {
       display: block;
-      width: 100%;
-      height: 100%;
+      inline-size: 100%;
+      block-size: 100%;
       object-fit: cover;
       mix-blend-mode: multiply;
       filter: grayscale(1) brightness(1.2) contrast(1.2);
@@ -94,7 +94,7 @@
         inset-block-start: 0;
         inset-inline: 0;
         z-index: 30;
-        height: 4px;
+        block-size: 4px;
         background-color: color("coral");
         transform-origin: 0 50%;
         animation-name: article-progress;
@@ -105,7 +105,7 @@
     }
 
     &__body {
-      max-width: 50rem;
+      max-inline-size: 50rem;
       padding: spacing(8) variables.$page-gutter;
       margin-inline: auto;
       container: article / inline-size;
@@ -164,7 +164,7 @@
     &__figure--wide {
       --article-figure-width: min(60rem, 100vw - 2 * #{variables.$page-gutter});
 
-      width: var(--article-figure-width);
+      inline-size: var(--article-figure-width);
       margin-inline: calc((100% - var(--article-figure-width)) / 2);
     }
 
@@ -179,8 +179,8 @@
       @include smooth(transform);
 
       display: block;
-      width: 100%;
-      height: auto;
+      inline-size: 100%;
+      block-size: auto;
     }
 
     @media (hover: hover) {
@@ -243,8 +243,8 @@
 
     &__quote::before {
       display: block;
-      width: rem(12);
-      height: rem(12);
+      inline-size: rem(12);
+      block-size: rem(12);
       margin: 0 auto spacing(2.5);
       content: "";
       background-color: color("coral");

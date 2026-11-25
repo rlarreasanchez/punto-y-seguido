@@ -33,7 +33,7 @@
 
       display: flex;
       flex-direction: column;
-      height: 100%;
+      block-size: 100%;
       overflow: hidden;
       background-color: color("surface");
       border-radius: 1rem;
@@ -58,8 +58,8 @@
       position: absolute;
       inset-block-end: spacing(-3);
       inset-inline-end: spacing(-3);
-      width: rem(96);
-      height: rem(96);
+      inline-size: rem(96);
+      block-size: rem(96);
       content: "";
       background-color: var(--speaker-accent);
       border-radius: 50%;
@@ -71,8 +71,8 @@
       @include smooth(transform, filter);
 
       display: block;
-      width: 100%;
-      height: 100%;
+      inline-size: 100%;
+      block-size: 100%;
       object-fit: cover;
       object-position: 50% 20%;
 

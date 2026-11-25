@@ -22,7 +22,7 @@
     }
 
     &__intro {
-      max-width: 40rem;
+      max-inline-size: 40rem;
       padding-inline: spacing(1.5);
       margin: 0 0 spacing(4);
       font-size: rem(18);
@@ -73,8 +73,8 @@
 
     &__face {
       flex: none;
-      width: rem(44);
-      height: rem(44);
+      inline-size: rem(44);
+      block-size: rem(44);
       object-fit: cover;
       border-radius: 50%;
     }

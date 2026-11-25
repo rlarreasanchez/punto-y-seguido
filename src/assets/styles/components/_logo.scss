@@ -13,8 +13,8 @@
     text-decoration: none;
 
     &__dot {
-      width: 0.875em;
-      height: 0.875em;
+      inline-size: 0.875em;
+      block-size: 0.875em;
       background-color: color("coral");
       border-radius: 50%;
 
