@@ -14,6 +14,12 @@
       --participa-accent: color(display-p3 0.9 0.32 0.2);
     }
 
+    --participa-wash: #{color("tint")};
+
+    @supports (color: oklch(from red l c h)) {
+      --participa-wash: oklch(from var(--participa-accent) 95% calc(c * 0.2) h);
+    }
+
     padding-block: spacing(8);
 
     // Cabecera
@@ -75,6 +81,13 @@
         color: color("surface");
       }
 
+      // postcss-bem-linter: ignore
+      @include hover {
+        &:not([aria-selected="true"]) {
+          background-color: var(--participa-wash);
+        }
+      }
+
       @include mq("sm") {
         flex-grow: 0;
         padding-inline: spacing(2);
@@ -113,7 +126,7 @@
       font-weight: 600;
 
       @include hover {
-        background-color: color("tint");
+        background-color: var(--participa-wash);
       }
     }
 
