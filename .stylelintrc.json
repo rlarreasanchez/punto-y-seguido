@@ -56,7 +56,16 @@
     ],
     "media-feature-name-disallowed-list": [
       "/^max-/"
-    ]
+    ],
+    "at-rule-disallowed-list": [
+      "import"
+    ],
+    "scss/dollar-variable-pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$",
+    "scss/at-mixin-pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$",
+    "scss/at-function-pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$",
+    "scss/percent-placeholder-pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$",
+    "scss/at-extend-no-missing-placeholder": true,
+    "scss/selector-no-redundant-nesting-selector": true
   },
   "overrides": [
     {
@@ -85,6 +94,14 @@
       "rules": {
         "color-no-hex": null,
         "declaration-property-unit-disallowed-list": null
+      }
+    },
+    {
+      "files": [
+        "src/assets/styles/_dependencies.scss"
+      ],
+      "rules": {
+        "at-rule-disallowed-list": null
       }
     }
   ]
