@@ -5,7 +5,8 @@
   ],
   "plugins": [
     "stylelint-selector-bem-pattern",
-    "stylelint-use-logical"
+    "stylelint-use-logical",
+    "stylelint-high-performance-animation"
   ],
   "rules": {
     "plugin/selector-bem-pattern": {
@@ -70,7 +71,8 @@
     "selector-disallowed-list": [
       "/\\.(btn|nav-link|navbar|nav-tabs|accordion|form-control|badge|alert)\\b/"
     ],
-    "csstools/use-logical": "always"
+    "csstools/use-logical": "always",
+    "plugin/no-low-performance-animation-properties": true
   },
   "overrides": [
     {
