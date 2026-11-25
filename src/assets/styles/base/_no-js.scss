@@ -5,6 +5,7 @@
   opacity: 1;
 }
 
+// stylelint-disable-next-line selector-disallowed-list -- Ninguna variable de Bootstrap oculta el botón del menú cuando no hay JavaScript
 .no-js .navbar-toggler {
   display: none;
 }
