@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Punto y seguido//Jornadas 2027//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jueves-1100-la-trama-como-mapa@punto-y-seguido
+DTSTAMP:20261124T000000Z
+DTSTART:20270422T090000Z
+DTEND:20270422T103000Z
+SUMMARY:Punto y seguido: La trama como mapa
+DESCRIPTION:La trama como mapa. Hugo Mercader. Jornadas de escritura «Punto y seguido».
+LOCATION:Aula 1\, Soria
+END:VEVENT
+END:VCALENDAR

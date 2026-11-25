@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Punto y seguido//Jornadas 2027//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sabado-1030-leer-en-voz-alta-para-corregir-ii@punto-y-seguido
+DTSTAMP:20261124T000000Z
+DTSTART:20270424T083000Z
+DTEND:20270424T100000Z
+SUMMARY:Punto y seguido: Leer en voz alta para corregir (II)
+DESCRIPTION:Leer en voz alta para corregir (II). Lucía Ferrán. Jornadas de escritura «Punto y seguido».
+LOCATION:Aula 2\, Soria
+END:VEVENT
+END:VCALENDAR

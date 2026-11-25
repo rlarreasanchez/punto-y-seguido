@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Punto y seguido//Jornadas 2027//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jueves-1700-escribir-en-la-lengua-de-otra-casa@punto-y-seguido
+DTSTAMP:20261124T000000Z
+DTSTART:20270422T150000Z
+DTEND:20270422T160000Z
+SUMMARY:Punto y seguido: Escribir en la lengua de otra casa
+DESCRIPTION:Escribir en la lengua de otra casa. Amara Diallo. Jornadas de escritura «Punto y seguido».
+LOCATION:Sala de lectura\, Soria
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Punto y seguido//Jornadas 2027//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sabado-1900-fallo-del-concurso-y-lectura-del-relato-ganador@punto-y-seguido
+DTSTAMP:20261124T000000Z
+DTSTART:20270424T170000Z
+DTEND:20270424T183000Z
+SUMMARY:Punto y seguido: Fallo del concurso y lectura del relato ganador
+DESCRIPTION:Fallo del concurso y lectura del relato ganador. Jurado de las jornadas. Jornadas de escritura «Punto y seguido».
+LOCATION:Sala de lectura\, Soria
+END:VEVENT
+END:VCALENDAR

@@ -104,7 +104,7 @@
       @include smooth(background-color, color);
 
       padding: spacing(1) spacing(1.5);
-      margin: auto 0 0;
+      margin: 0;
       font-size: rem(15);
       font-weight: 600;
       color: color("brand-deep");
@@ -118,12 +118,29 @@
       line-height: 1.4;
     }
 
+    // Día, hora y botón del calendario forman un bloque pegado al pie
     &__when {
-      margin: 0;
+      margin: auto 0 0;
       font-size: rem(15);
       font-weight: 700;
       font-variant-numeric: lining-nums;
       color: color("brand");
+    }
+
+    &__calendars {
+      display: flex;
+      flex-wrap: wrap;
+      gap: spacing(1);
+      justify-content: center;
+    }
+
+    &__calendar {
+      @include calendar-link;
+    }
+
+    // Día al que se refiere el grupo cuando la charla tiene dos sesiones
+    &__calendar-day {
+      font-variant-numeric: lining-nums;
     }
 
     // Al llegar desde la guía la tarjeta elegida se señala
@@ -177,8 +194,12 @@
         text-align: start;
       }
 
-      &__talk {
-        margin-block-start: spacing(1);
+      &__calendars {
+        justify-content: flex-start;
+      }
+
+      &__when {
+        margin-block-start: 0;
       }
     }
   }

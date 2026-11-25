@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Punto y seguido//Jornadas 2027//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:domingo-1030-microrrelato-escribir-con-lo-que-falta@punto-y-seguido
+DTSTAMP:20261124T000000Z
+DTSTART:20270425T083000Z
+DTEND:20270425T100000Z
+SUMMARY:Punto y seguido: Microrrelato: escribir con lo que falta
+DESCRIPTION:Microrrelato: escribir con lo que falta. Rubén Salcedo. Jornadas de escritura «Punto y seguido».
+LOCATION:Aula 2\, Soria
+END:VEVENT
+END:VCALENDAR

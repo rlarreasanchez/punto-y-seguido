@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Punto y seguido//Jornadas 2027//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:viernes-1700-lo-que-un-editor-lee-en-la-primera-pagina@punto-y-seguido
+DTSTAMP:20261124T000000Z
+DTSTART:20270423T150000Z
+DTEND:20270423T160000Z
+SUMMARY:Punto y seguido: Lo que un editor lee en la primera página
+DESCRIPTION:Lo que un editor lee en la primera página. Tomás Arregui. Jornadas de escritura «Punto y seguido».
+LOCATION:Sala de lectura\, Soria
+END:VEVENT
+END:VCALENDAR

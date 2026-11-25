@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Punto y seguido//Jornadas 2027//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:viernes-1930-dia-del-libro-un-minuto-por-persona@punto-y-seguido
+DTSTAMP:20261124T000000Z
+DTSTART:20270423T173000Z
+DTEND:20270423T183000Z
+SUMMARY:Punto y seguido: Día del Libro: un minuto por persona
+DESCRIPTION:Día del Libro: un minuto por persona. Abierta al público. Jornadas de escritura «Punto y seguido».
+LOCATION:Claustro\, Soria
+END:VEVENT
+END:VCALENDAR

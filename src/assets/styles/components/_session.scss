@@ -64,6 +64,17 @@
       color: color("ink-soft");
     }
 
+    // Añadir la sesión a Google Calendar o descargarla como fichero .ics
+    &__calendar {
+      @include calendar-link;
+
+      margin-block-start: spacing(1);
+    }
+
+    &__calendar-icon {
+      flex: none;
+    }
+
     // Cada tipo de sesión tiene su tono en OKLCH
     &__type {
       --session-hue: 264deg;

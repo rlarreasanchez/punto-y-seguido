@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Punto y seguido//Jornadas 2027//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sabado-1230-finales-que-no-cierran@punto-y-seguido
+DTSTAMP:20261124T000000Z
+DTSTART:20270424T103000Z
+DTEND:20270424T120000Z
+SUMMARY:Punto y seguido: Finales que no cierran
+DESCRIPTION:Finales que no cierran. Carmen Villalba. Jornadas de escritura «Punto y seguido».
+LOCATION:Aula 1\, Soria
+END:VEVENT
+END:VCALENDAR

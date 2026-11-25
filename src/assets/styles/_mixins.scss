@@ -50,3 +50,63 @@
     }
   }
 }
+
+/// Grupo compacto para añadir una sesión al calendario: un icono de
+/// calendario y dos botones redondos, solo con icono, uno a Google Calendar
+/// y otro a la descarga del fichero .ics.
+@mixin calendar-link {
+  display: inline-flex;
+  gap: functions.spacing(0.5);
+  align-items: center;
+  padding: functions.spacing(0.375);
+  padding-inline-start: functions.spacing(1.25);
+  font-size: functions.rem(14);
+  font-weight: 600;
+  color: functions.color("brand");
+  background-color: functions.color("tint");
+  border-radius: 2rem;
+
+  > i {
+    margin-inline-end: functions.spacing(0.25);
+    font-size: functions.rem(16);
+  }
+
+  a {
+    @include smooth(color, background-color, transform);
+
+    display: inline-grid;
+    place-items: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    font-size: functions.rem(15);
+    color: functions.color("brand");
+    text-decoration: none;
+    background-color: #fff;
+    border-radius: 50%;
+
+    @include hover {
+      color: #fff;
+      background-color: functions.color("brand");
+      transform: translateY(-2px);
+    }
+
+    &:active {
+      transform: none;
+    }
+
+    &:focus-visible {
+      outline: 2px solid functions.color("brand");
+      outline-offset: 2px;
+    }
+
+    @media (pointer: coarse) {
+      width: 2.75rem;
+      height: 2.75rem;
+    }
+
+    // En modo de alto contraste el fondo desaparece: se dibuja el botón
+    @media (forced-colors: active) {
+      border: 1px solid LinkText;
+    }
+  }
+}

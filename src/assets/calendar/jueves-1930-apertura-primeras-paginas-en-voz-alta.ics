@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Punto y seguido//Jornadas 2027//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jueves-1930-apertura-primeras-paginas-en-voz-alta@punto-y-seguido
+DTSTAMP:20261124T000000Z
+DTSTART:20270422T173000Z
+DTEND:20270422T183000Z
+SUMMARY:Punto y seguido: Apertura: primeras páginas en voz alta
+DESCRIPTION:Apertura: primeras páginas en voz alta. Abierta al público. Jornadas de escritura «Punto y seguido».
+LOCATION:Claustro\, Soria
+END:VEVENT
+END:VCALENDAR

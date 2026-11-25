@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Punto y seguido//Jornadas 2027//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:domingo-1300-cierre-la-frase-siguiente@punto-y-seguido
+DTSTAMP:20261124T000000Z
+DTSTART:20270425T110000Z
+DTEND:20270425T120000Z
+SUMMARY:Punto y seguido: Cierre: la frase siguiente
+DESCRIPTION:Cierre: la frase siguiente. Abierta al público. Jornadas de escritura «Punto y seguido».
+LOCATION:Claustro\, Soria
+END:VEVENT
+END:VCALENDAR
