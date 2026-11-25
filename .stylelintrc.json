@@ -15,64 +15,170 @@
     "selector-class-pattern": [
       "^[a-z0-9]+(?:-[a-z0-9]+)*(?:__[a-z0-9]+(?:-[a-z0-9]+)*)?(?:--[a-z0-9]+(?:-[a-z0-9]+)*)?$",
       {
-        "message": "Usa BEM en kebab-case (bloque__elemento--modificador)."
+        "message": "G1: usa BEM en kebab-case (bloque__elemento--modificador)."
       }
     ],
-    "selector-max-id": 0,
-    "declaration-no-important": true,
-    "color-named": "never",
+    "selector-max-id": [
+      0,
+      {
+        "message": "G2: no uses selectores de ID; usa una clase."
+      }
+    ],
+    "declaration-no-important": [
+      true,
+      {
+        "message": "G2: no uses !important; ordena las capas o baja la especificidad."
+      }
+    ],
+    "color-named": [
+      "never",
+      {
+        "message": "G3: usa un token de color de _variables.scss, no un color con nombre."
+      }
+    ],
     "max-nesting-depth": [
       3,
       {
         "ignore": [
           "blockless-at-rules",
           "pseudo-classes"
-        ]
+        ],
+        "message": "G11: anida como máximo 3 niveles."
       }
     ],
     "scss/at-import-partial-extension-disallowed-list": null,
-    "selector-max-compound-selectors": 3,
-    "selector-max-specificity": "0,3,1",
-    "selector-no-qualifying-type": true,
-    "selector-max-type": 0,
-    "color-no-hex": true,
-    "declaration-property-unit-disallowed-list": {
-      "font-size": [
-        "px"
-      ]
-    },
+    "selector-max-compound-selectors": [
+      3,
+      {
+        "message": "G2: como máximo 3 selectores compuestos; aplana el selector."
+      }
+    ],
+    "selector-max-specificity": [
+      "0,3,1",
+      {
+        "message": "G2: especificidad demasiado alta; usa una sola clase BEM por regla."
+      }
+    ],
+    "selector-no-qualifying-type": [
+      true,
+      {
+        "message": "G2: no cualifiques una clase con un elemento (a.clase)."
+      }
+    ],
+    "selector-max-type": [
+      0,
+      {
+        "message": "G2: no uses selectores de elemento fuera de base/ y del artículo; usa una clase."
+      }
+    ],
+    "color-no-hex": [
+      true,
+      {
+        "message": "G3: usa un token de color de _variables.scss, no un hexadecimal."
+      }
+    ],
+    "declaration-property-unit-disallowed-list": [
+      {
+        "font-size": [
+          "px"
+        ]
+      },
+      {
+        "message": "G4: los tamaños de fuente van en rem, no en px."
+      }
+    ],
     "unit-allowed-list": [
-      "px",
-      "rem",
-      "em",
-      "%",
-      "vw",
-      "vh",
-      "dvh",
-      "cqi",
-      "fr",
-      "deg",
-      "ms",
-      "s",
-      "ch"
+      [
+        "px",
+        "rem",
+        "em",
+        "%",
+        "vw",
+        "vh",
+        "dvh",
+        "cqi",
+        "fr",
+        "deg",
+        "ms",
+        "s",
+        "ch"
+      ],
+      {
+        "message": "G4: unidad no permitida; usa una de la lista del proyecto."
+      }
     ],
     "media-feature-name-disallowed-list": [
-      "/^max-/"
+      [
+        "/^max-/"
+      ],
+      {
+        "message": "G5: mobile first; usa solo min-width en las media queries."
+      }
     ],
     "at-rule-disallowed-list": [
-      "import"
+      [
+        "import"
+      ],
+      {
+        "message": "G6: usa @use/@forward en lugar de @import (salvo Bootstrap)."
+      }
     ],
-    "scss/dollar-variable-pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$",
-    "scss/at-mixin-pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$",
-    "scss/at-function-pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$",
-    "scss/percent-placeholder-pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$",
-    "scss/at-extend-no-missing-placeholder": true,
-    "scss/selector-no-redundant-nesting-selector": true,
+    "scss/dollar-variable-pattern": [
+      "^[a-z][a-z0-9]*(-[a-z0-9]+)*$",
+      {
+        "message": "G7: nombra la variable en kebab-case."
+      }
+    ],
+    "scss/at-mixin-pattern": [
+      "^[a-z][a-z0-9]*(-[a-z0-9]+)*$",
+      {
+        "message": "G7: nombra el mixin en kebab-case."
+      }
+    ],
+    "scss/at-function-pattern": [
+      "^[a-z][a-z0-9]*(-[a-z0-9]+)*$",
+      {
+        "message": "G7: nombra la función en kebab-case."
+      }
+    ],
+    "scss/percent-placeholder-pattern": [
+      "^[a-z][a-z0-9]*(-[a-z0-9]+)*$",
+      {
+        "message": "G7: nombra el placeholder en kebab-case."
+      }
+    ],
+    "scss/at-extend-no-missing-placeholder": [
+      true,
+      {
+        "message": "G7: @extend solo con un placeholder (%nombre)."
+      }
+    ],
+    "scss/selector-no-redundant-nesting-selector": [
+      true,
+      {
+        "message": "G11: quita el & redundante del selector anidado."
+      }
+    ],
     "selector-disallowed-list": [
-      "/\\.(btn|nav-link|navbar|nav-tabs|accordion|form-control|badge|alert)\\b/"
+      [
+        "/\\.(btn|nav-link|navbar|nav-tabs|accordion|form-control|badge|alert)\\b/"
+      ],
+      {
+        "message": "G8: personaliza Bootstrap con variables Sass, no sobrescribas sus clases."
+      }
     ],
-    "csstools/use-logical": "always",
-    "plugin/no-low-performance-animation-properties": true
+    "csstools/use-logical": [
+      "always",
+      {
+        "message": "G9: usa propiedades lógicas (inline/block) en lugar de físicas (width, left, top...)."
+      }
+    ],
+    "plugin/no-low-performance-animation-properties": [
+      true,
+      {
+        "message": "G10: anima solo transform y opacity."
+      }
+    ]
   },
   "overrides": [
     {
@@ -91,7 +197,12 @@
         "src/assets/styles/layouts/_home.scss"
       ],
       "rules": {
-        "selector-max-specificity": "0,4,0"
+        "selector-max-specificity": [
+          "0,4,0",
+          {
+            "message": "G2: especificidad demasiado alta; usa una sola clase BEM por regla."
+          }
+        ]
       }
     },
     {
