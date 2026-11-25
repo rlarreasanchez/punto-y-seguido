@@ -3,7 +3,9 @@
     "stylelint-config-standard-scss",
     "stylelint-config-recess-order"
   ],
-  "plugins": ["stylelint-selector-bem-pattern"],
+  "plugins": [
+    "stylelint-selector-bem-pattern"
+  ],
   "rules": {
     "plugin/selector-bem-pattern": {
       "preset": "bem"
@@ -20,9 +22,37 @@
     "max-nesting-depth": [
       3,
       {
-        "ignore": ["blockless-at-rules", "pseudo-classes"]
+        "ignore": [
+          "blockless-at-rules",
+          "pseudo-classes"
+        ]
       }
     ],
-    "scss/at-import-partial-extension-disallowed-list": null
-  }
+    "scss/at-import-partial-extension-disallowed-list": null,
+    "selector-max-compound-selectors": 3,
+    "selector-max-specificity": "0,3,1",
+    "selector-no-qualifying-type": true,
+    "selector-max-type": 0
+  },
+  "overrides": [
+    {
+      "files": [
+        "src/assets/styles/base/**/*.scss",
+        "src/assets/styles/layouts/_article.scss",
+        "src/assets/styles/_mixins.scss"
+      ],
+      "rules": {
+        "selector-max-type": null
+      }
+    },
+    {
+      "files": [
+        "src/assets/styles/components/_signup.scss",
+        "src/assets/styles/layouts/_home.scss"
+      ],
+      "rules": {
+        "selector-max-specificity": "0,4,0"
+      }
+    }
+  ]
 }
