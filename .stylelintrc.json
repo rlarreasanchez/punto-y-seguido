@@ -53,6 +53,9 @@
       "ms",
       "s",
       "ch"
+    ],
+    "media-feature-name-disallowed-list": [
+      "/^max-/"
     ]
   },
   "overrides": [
