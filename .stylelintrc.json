@@ -96,6 +96,8 @@
         "vw",
         "vh",
         "dvh",
+        "svh",
+        "lh",
         "cqi",
         "fr",
         "deg",

@@ -17,7 +17,11 @@
     padding-block: spacing(8);
 
     // Cabecera
+    // Altura mínima con svh: no salta cuando la barra del navegador se muestra u oculta
     &__hero {
+      display: grid;
+      align-content: center;
+      min-block-size: min(30svh, 16rem);
       margin-block-end: calc(-1 * spacing(4));
     }
 
@@ -115,6 +119,7 @@
 
     &__heading {
       margin: 0 0 spacing(3);
+      margin-block-end: 0.75lh;
       font-size: rem(32);
       color: color("brand");
     }
