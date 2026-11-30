@@ -7,7 +7,7 @@ export function initMarquee() {
   if (!marquee) return;
 
   const button = marquee.querySelector(".marquee__button");
-  const icon = button.querySelector("i");
+  const icon = button.querySelector(".icon");
 
   button.addEventListener("click", () => {
     const paused = marquee.classList.toggle("marquee--paused");
@@ -16,7 +16,7 @@ export function initMarquee() {
       "aria-label",
       paused ? "Reanudar la cinta de texto" : "Pausar la cinta de texto",
     );
-    icon.classList.toggle("fa-pause", !paused);
-    icon.classList.toggle("fa-play", paused);
+    icon.classList.toggle("icon--pause", !paused);
+    icon.classList.toggle("icon--play", paused);
   });
 }

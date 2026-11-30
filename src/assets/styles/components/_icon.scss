@@ -1,0 +1,42 @@
+/** @define icon */
+@use "sass:map";
+
+// Iconos SVG sueltos de Font Awesome Free en lugar de sus webfonts
+$icon-source: "~/node_modules/@fortawesome/fontawesome-free/svgs";
+$icons: (
+  "arrow-left": "solid/arrow-left",
+  "arrow-right": "solid/arrow-right",
+  "bars": "solid/bars",
+  "calendar-plus": "solid/calendar-plus",
+  "download": "solid/download",
+  "pause": "solid/pause",
+  "play": "solid/play",
+  "bluesky": "brands/bluesky",
+  "google": "brands/google",
+  "instagram": "brands/instagram",
+  "youtube": "brands/youtube",
+);
+
+@layer components {
+  .icon {
+    display: inline-block;
+    flex: none;
+    inline-size: 1.25em;
+    block-size: 1em;
+    vertical-align: -0.125em;
+    background-color: currentcolor;
+    mask: var(--icon-shape) center / contain no-repeat;
+
+    // En alto contraste el fondo se fuerza y el icono desaparecería
+    @media (forced-colors: active) {
+      forced-color-adjust: none;
+    }
+  }
+
+  @each $name, $path in $icons {
+    // stylelint-disable-next-line plugin/selector-bem-pattern -- El linter BEM no resuelve la interpolación; el modificador sale icon--<nombre>
+    .icon--#{$name} {
+      --icon-shape: url("data-url:#{$icon-source}/#{$path}.svg");
+    }
+  }
+}
